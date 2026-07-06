@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Senpa1si1der",
+    "username": "SmpKaChacha",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "pookiesmp-Phs2.aternos.me",
-    "port": 54084,
+    "ip": "CuhhhSMP.aternos.me",
+    "port": 48276,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -32,7 +32,7 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to SoloPlayz!",
+        "Subscribe to Spidx_Mohan and DesiGojo also spyerplayz!",
         "Want Cheap Premium MC Server? https://discord.gg/VRMUnDkf95"
       ]
     },
